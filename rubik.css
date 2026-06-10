@@ -37,8 +37,11 @@ p{
   font-size: 70%;
   padding: 7px;
   font-weight: normal;
+  font-family: italic;
+  background-color: white;
 }
 
 li{
   font-weight:bold;
+  list-style: square;
 }
